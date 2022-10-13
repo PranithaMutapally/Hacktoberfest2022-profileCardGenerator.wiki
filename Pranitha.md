@@ -1,0 +1,1 @@
+Welcome to the Hacktoberfest2022-profileCardGenerator wiki!![profile picture](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.freeiconspng.com%2Fimages%2Fprofile-icon-png&psig=AOvVaw3JREPfjOjbt7QLUTL6kV2u&ust=1665755518986000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCIj00Imt3foCFQAAAAAdAAAAABAL)
